@@ -1,0 +1,23 @@
+date,description,amount,category
+2026-11-01,Customer payment - Invoice 1042,185000,inflow
+2026-11-02,UPI sale - Retail,42000,inflow
+2026-11-03,Vendor payment - Raw materials,-95000,outflow
+2026-11-05,Salary payout,-120000,outflow
+2026-11-07,Customer payment - Invoice 1045,210000,inflow
+2026-11-08,GST payment - GSTR-3B,-45000,outflow
+2026-11-10,UPI sale - Online,38000,inflow
+2026-11-12,Electricity bill,-18000,outflow
+2026-11-14,Customer payment - Invoice 1048,165000,inflow
+2026-11-15,Vendor payment - Packaging,-32000,outflow
+2026-11-18,Loan EMI,-55000,outflow
+2026-11-20,UPI sale - Retail,51000,inflow
+2026-11-22,Customer payment - Invoice 1051,195000,inflow
+2026-11-25,Office rent,-40000,outflow
+2026-11-27,Vendor payment - Raw materials,-88000,outflow
+2026-11-28,UPI sale - Online,29000,inflow
+2026-12-01,Customer payment - Invoice 1054,220000,inflow
+2026-12-03,Salary payout,-120000,outflow
+2026-12-05,GST payment,-42000,outflow
+2026-12-08,Customer payment - Invoice 1057,175000,inflow
+2026-12-10,Vendor payment - Logistics,-28000,outflow
+2026-12-12,UPI sale - Retail,47000,inflow
